@@ -6,6 +6,11 @@ Use discretion when crawling or scraping in accordance with terms of use of each
 
 ## General Information
 
-All responses are returned in JSON, and the object hereafter referred to as ***DomNode*** is used to represent the most relevant aspects of each DOM element returned. A DomNode is considered as an entity classified by it's HTML tag, and a "child" of a DomNode is defined as an HTML tag element nested inside its parent element. All requests returning content are structured as DomNode objects, designed as follows:
+All responses are returned in JSON, and the object hereafter referred to as ***DomNode*** is used to represent the most relevant aspects of each DOM element returned. A DomNode is considered as an entity classified by it's HTML tag, and a "child" of a DomNode is defined as an HTML tag element nested inside its parent element. 
 
+The "tagType" field holds a string value for the HTML tag type. The field "ownText" represents the text string contained within the HTML tags for this DomNode. The "id" and "className" fields are string representations of the CSS __id__ and __class__ selectors, respectively. The field "scriptData" contains a string of any `<script></script>` parameters that exist within the DomNode. The field "dataSet" returns a HashMap of any custom HTML5 data attributes in the DomNode. Finally, "children" is an array of DomNode objects, if the parent DomNode object possesses children.
+
+All requests returning content are structured as DomNode objects, designed as follows:
+
+![JSON example response](https://cloud.githubusercontent.com/assets/17655405/21154469/51054470-c123-11e6-943d-c71fcd4dcf0d.png)
 
