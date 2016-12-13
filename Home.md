@@ -16,10 +16,26 @@ All requests returning content are structured as DomNode objects, designed as fo
 
 ![JSON example response](https://cloud.githubusercontent.com/assets/17655405/21154469/51054470-c123-11e6-943d-c71fcd4dcf0d.png)
 
+
 ### Encoding
 
 Endpoint requests are only encoded for the portion of the URI that will be scraped/crawled. The encoded portion needs to be double encoded in UTF-8. 
 
-Example:
 
-GET https://simplescraper.herokuapp.com/
+***Example:***
+
+If the desired endpoint is:
+
+`GET https://simplescraper.herokuapp.com/getFullDomStructure/scrapeURL`
+
+the `scrapeURL` would be constructed as follows, where the `rawUrl` is the URL you wish to scrape:
+
+![URL construction](https://cloud.githubusercontent.com/assets/17655405/21155488/35bfcf24-c127-11e6-9c0f-a04b4abaf126.png)
+
+and the encoded portion would result in:
+
+![encoded URL](https://cloud.githubusercontent.com/assets/17655405/21155587/8aa09f78-c127-11e6-9a5e-1f3ba406379b.png)
+
+The full request would be formatted as:
+
+`GET https://simplescraper.herokuapp.com/getFullDomStructure/https%253A%252F%252Fwww.example.com%252Ftest`
