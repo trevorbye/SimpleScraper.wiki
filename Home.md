@@ -16,3 +16,10 @@ All requests returning content are structured as DomNode objects, designed as fo
 
 ![JSON example response](https://cloud.githubusercontent.com/assets/17655405/21154469/51054470-c123-11e6-943d-c71fcd4dcf0d.png)
 
+### Encoding
+
+Endpoint requests are only encoded for the portion of the URI that will be scraped/crawled. The encoded portion needs to be double encoded in UTF-8. 
+
+Example:
+
+GET https://simplescraper.herokuapp.com/
