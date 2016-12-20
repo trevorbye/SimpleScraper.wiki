@@ -60,6 +60,23 @@ __Response Format:__ JSON
 
 __Example Request:__ `GET https://simplescraper.herokuapp.com/getFullDomStructure/https%253A%252F%252Fspring.io%252Fguides%252Fgs%252Fhandling-form-submission%252F`
 
-__Example Response:__
+__Success Response:__
 
 
+Code: `200`
+
+Content:
+![Example request.](https://cloud.githubusercontent.com/assets/17655405/21362972/6afcad24-c69f-11e6-9bd1-508e0c567895.png)
+*This is a simplified response; requesting the entire DOM on a modern large-scale web page will return a large JSON.
+
+
+__Error Response:__
+
+
+Code: `400 Bad Request` <br>
+Content: `{error : "MALFORMED URL."}`
+
+OR
+
+Code: `204 No Content.` <br>
+Content: `{error : "DOM STRUCTURE IS MISSING OR OTHERWISE NOT UNDERSTOOD BY THIS API."}`
