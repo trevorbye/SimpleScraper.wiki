@@ -45,7 +45,21 @@ The full request would be formatted as:
 For CSS classes that include spaces, the space must be encoded _once_ with a `+` character. Classes without a space do not need to be encoded, but they _can_ be encoded *once* if desired. 
 
 CSS id attributes do not need to be encoded, but if desired they can be encoded *once*.
+<br>
 
+#Endpoints
 
+<br>
+##getFullDomStructure/:url
+
+__Description:__ Returns entire available DOM content for specified URL as an array of nested DomNode objects.
+
+__Method:__ GET
+
+__Response Format:__ JSON
+
+__Example Request:__ `GET https://simplescraper.herokuapp.com/getFullDomStructure/https%253A%252F%252Fspring.io%252Fguides%252Fgs%252Fhandling-form-submission%252F`
+
+__Example Response:__
 
 
