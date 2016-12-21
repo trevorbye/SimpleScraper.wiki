@@ -50,7 +50,7 @@ CSS id attributes do not need to be encoded, but if desired they can be encoded 
 #Endpoints
 
 <br>
-##getFullDomStructure/:url
+##/getFullDomStructure/:url
 
 __Description:__ Returns entire available DOM content for specified URL as an array of nested DomNode objects.
 
@@ -66,7 +66,7 @@ __Success Response:__
 Code: `200`
 
 Content:
-![Example request.](https://cloud.githubusercontent.com/assets/17655405/21362972/6afcad24-c69f-11e6-9bd1-508e0c567895.png)
+![Example response.](https://cloud.githubusercontent.com/assets/17655405/21362972/6afcad24-c69f-11e6-9bd1-508e0c567895.png)
 *This is a simplified response; requesting the entire DOM on a modern large-scale web page will return a large JSON.
 
 
@@ -78,5 +78,40 @@ Content: `{error : "MALFORMED URL."}`
 
 OR
 
-Code: `204 No Content.` <br>
+Code: `204 No Content` <br>
 Content: `{error : "DOM STRUCTURE IS MISSING OR OTHERWISE NOT UNDERSTOOD BY THIS API."}`
+
+
+
+<br>
+##/getDomNodeListByClassStarting/:className/:url
+
+__Description:__ Returns an array of nested DomNode objects for the classname starting with the string `:className`.
+
+__Method:__ GET
+
+__Response Format:__ JSON
+
+__Example Request:__ `GET https://simplescraper.herokuapp.com/getDomNodeListByClassStarting/row-fluid/https%253A%252F%252Fspring.io%252Fguides%252Fgs%252Fhandling-form-submission%252F`
+
+__Success Response:__
+
+
+Code: `200`
+
+Content:
+<br>
+![Example response.](https://cloud.githubusercontent.com/assets/17655405/21393406/1ee70f88-c749-11e6-8d58-851d12f17677.png)
+
+
+
+__Error Response:__
+
+
+Code: `400 Bad Request` <br>
+Content: `{error : "MALFORMED URL."}`
+
+OR
+
+Code: `204 No Content` <br>
+Content: `{error : "CLASS COULD NOT BE FOUND."}`
