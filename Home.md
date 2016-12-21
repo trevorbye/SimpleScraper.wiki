@@ -74,12 +74,12 @@ __Error Response:__
 
 
 Code: `400 Bad Request` <br>
-Content: `{error : "MALFORMED URL."}`
+Content: `{"error" : "MALFORMED URL."}`
 
 OR
 
 Code: `204 No Content` <br>
-Content: `{error : "DOM STRUCTURE IS MISSING OR OTHERWISE NOT UNDERSTOOD BY THIS API."}`
+Content: `{"error" : "DOM STRUCTURE IS MISSING OR OTHERWISE NOT UNDERSTOOD BY THIS API."}`
 
 
 
@@ -109,12 +109,12 @@ __Error Response:__
 
 
 Code: `400 Bad Request` <br>
-Content: `{error : "MALFORMED URL."}`
+Content: `{"error" : "MALFORMED URL."}`
 
 OR
 
 Code: `204 No Content` <br>
-Content: `{error : "CLASS COULD NOT BE FOUND."}`
+Content: `{"error" : "CLASS COULD NOT BE FOUND."}`
 
 
 
@@ -143,12 +143,12 @@ __Error Response:__
 
 
 Code: `400 Bad Request` <br>
-Content: `{error : "MALFORMED URL."}`
+Content: `{"error" : "MALFORMED URL."}`
 
 OR
 
 Code: `204 No Content` <br>
-Content: `{error : "ID COULD NOT BE FOUND."}`
+Content: `{"error" : "ID COULD NOT BE FOUND."}`
 
 
 
@@ -183,9 +183,9 @@ __Error Response:__
 
 
 Code: `400 Bad Request` <br>
-Content: `{error : "MALFORMED URL."}`
+Content: `{"error" : "MALFORMED URL."}`
 
 OR
 
 Code: `204 No Content` <br>
-Content: `{error : "NO LINKS FOUND. POTENTIALLY CORRUPT DOM STRUCTURE."}`
+Content: `{"error" : "NO LINKS FOUND. POTENTIALLY CORRUPT DOM STRUCTURE."}`
