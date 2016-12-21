@@ -149,3 +149,43 @@ OR
 
 Code: `204 No Content` <br>
 Content: `{error : "ID COULD NOT BE FOUND."}`
+
+
+
+<br>
+##/getAllPageLinks/:abs/:url
+
+__Description:__ Returns an array of strings for each link on the specified page.
+
+__URL Params:__ :abs = `true` or `false`.
+
+`true`: specifying the absolute parameter as true will format all URLs as absolute path references. (Best for crawling purposes).
+
+`false`: specifying the absolute parameter as false will format all URLs as relative path references.
+
+__Method:__ GET
+
+__Response Format:__ JSON
+
+__Example Request:__ `GET https://simplescraper.herokuapp.com/getAllPageLinks/true/https%253A%252F%252Fspring.io%252Fguides%252Fgs%252Fhandling-form-submission%252F"`
+
+__Success Response:__
+
+
+Code: `200`
+
+Content:
+<br>
+
+
+
+__Error Response:__
+
+
+Code: `400 Bad Request` <br>
+Content: `{error : "MALFORMED URL."}`
+
+OR
+
+Code: `204 No Content` <br>
+Content: `{error : "NO LINKS FOUND. POTENTIALLY CORRUPT DOM STRUCTURE."}`
