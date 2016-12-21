@@ -115,3 +115,37 @@ OR
 
 Code: `204 No Content` <br>
 Content: `{error : "CLASS COULD NOT BE FOUND."}`
+
+
+
+<br>
+##/getDomNodeById/:id/:url
+
+__Description:__ Returns a DomNode object for a specified `:id` existing within a `:url`, and its children if applicable.
+
+__Method:__ GET
+
+__Response Format:__ JSON
+
+__Example Request:__ `GET https://simplescraper.herokuapp.com/getDomNodeById/sidebar/https%253A%252F%252Fspring.io%252Fguides%252Fgs%252Fhandling-form-submission%252F`
+
+__Success Response:__
+
+
+Code: `200`
+
+Content:
+<br>
+![Example response.](https://cloud.githubusercontent.com/assets/17655405/21393879/39eaf216-c74b-11e6-9123-3ebe9953f79d.png)
+
+
+__Error Response:__
+
+
+Code: `400 Bad Request` <br>
+Content: `{error : "MALFORMED URL."}`
+
+OR
+
+Code: `204 No Content` <br>
+Content: `{error : "ID COULD NOT BE FOUND."}`
