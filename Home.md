@@ -47,6 +47,12 @@ For CSS classes that include spaces, the space must be encoded _once_ with a `+`
 CSS id attributes do not need to be encoded, but if desired they can be encoded *once*.
 <br>
 
+
+###Global Errors
+
+A `406` response code indicates that the HTTP headers do not include `Accept: application/json`. This is common when requesting a URL ending with `.html`, `.htm` etc. Endpoint-level errors are described in detail for each endpoint.
+
+
 #Endpoints
 
 <br>
@@ -176,7 +182,7 @@ Code: `200`
 
 Content:
 <br>
-
+![Example response.](https://cloud.githubusercontent.com/assets/17655405/21429887/a043494e-c815-11e6-8031-c562cd796dde.png)
 
 
 __Error Response:__
@@ -189,3 +195,32 @@ OR
 
 Code: `204 No Content` <br>
 Content: `{"error" : "NO LINKS FOUND. POTENTIALLY CORRUPT DOM STRUCTURE."}`
+
+
+
+<br>
+##/validUrl/:url
+
+__Description:__ Verifies whether or not a requested `:url` will work with other endpoints within the API.
+
+__Method:__ GET
+
+__Response Format:__ JSON
+
+__Example Request:__ `GET https://simplescraper.herokuapp.com/validUrl/https%253A%252F%252Fspring.io%252Fguides%252Fgs%252Fhandling-form-submission%252F"`
+
+__Success Response:__
+
+
+Code: `200`
+
+Content: `{"validUrl" : true}`
+<br>
+
+
+__Error Response:__
+
+
+Code: `200` <br>
+Content: `{"validUrl" : false}`
+
