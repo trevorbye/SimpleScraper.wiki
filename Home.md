@@ -19,7 +19,7 @@ All requests returning content are structured as DomNode objects, designed as fo
 
 ### Encoding
 
-Endpoint requests are only encoded for the portion of the URI that will be scraped/crawled. The encoded portion needs to be double encoded in UTF-8. 
+Endpoint requests are only encoded for the portion of the URI that will be scraped/crawled. The encoded portion needs to be double-encoded in UTF-8. 
 
 
 ***Example:***
