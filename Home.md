@@ -53,9 +53,8 @@ CSS id attributes do not need to be encoded, but if desired they can be encoded 
 A `406` response code indicates that the HTTP headers do not include `Accept: application/json`. This is common when requesting a URL ending with `.html`, `.htm` etc. Endpoint-level errors are described in detail for each endpoint.
 
 
-#Endpoints
+# Endpoints
 
-<br>
 ## /getFullDomStructure/:url
 
 __Description:__ Returns entire available DOM content for specified URL as an array of nested DomNode objects.
@@ -88,8 +87,6 @@ Code: `204 No Content` <br>
 Content: `{"error" : "DOM STRUCTURE IS MISSING OR OTHERWISE NOT UNDERSTOOD BY THIS API."}`
 
 
-
-<br>
 ## /getDomNodeListByClassStarting/:className/:url
 
 __Description:__ Returns an array of nested DomNode objects for the classname starting with the string `:className`.
@@ -123,8 +120,6 @@ Code: `204 No Content` <br>
 Content: `{"error" : "CLASS COULD NOT BE FOUND."}`
 
 
-
-<br>
 ## /getDomNodeById/:id/:url
 
 __Description:__ Returns a DomNode object for a specified `:id` existing within a `:url`, and its children if applicable.
@@ -157,8 +152,6 @@ Code: `204 No Content` <br>
 Content: `{"error" : "ID COULD NOT BE FOUND."}`
 
 
-
-<br>
 ## /getAllPageLinks/:abs/:url
 
 __Description:__ Returns an array of strings for each link on the specified page.
@@ -197,8 +190,6 @@ Code: `204 No Content` <br>
 Content: `{"error" : "NO LINKS FOUND. POTENTIALLY CORRUPT DOM STRUCTURE."}`
 
 
-
-<br>
 ## /validUrl/:url
 
 __Description:__ Verifies whether or not a requested `:url` will work with other endpoints within the API.
