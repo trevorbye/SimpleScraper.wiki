@@ -1,4 +1,4 @@
-# SimpleScraper Reference Documentation #
+## SimpleScraper Reference Documentation #
 
 SimpleScraper is a RESTful API designed to be a micro-service solution for trivial and straightforward web scraping/crawling tasks, in order to avoid coding your own scraper. Various endpoints support grabbing DOM elements by class or id, gathering all page links for crawling, and returning entire DOM content for text-mining etc. Developed using Spring Boot.
 
@@ -40,7 +40,7 @@ The full request would be formatted as:
 
 `GET https://simplescraper.herokuapp.com/getFullDomStructure/https%253A%252F%252Fwww.example.com%252Ftest`  
 
-###Class & Id Encoding:
+### Class & Id Encoding:
 
 For CSS classes that include spaces, the space must be encoded _once_ with a `+` character. Classes without a space do not need to be encoded, but they _can_ be encoded *once* if desired. 
 
@@ -48,7 +48,7 @@ CSS id attributes do not need to be encoded, but if desired they can be encoded 
 <br>
 
 
-###Global Errors
+### Global Errors
 
 A `406` response code indicates that the HTTP headers do not include `Accept: application/json`. This is common when requesting a URL ending with `.html`, `.htm` etc. Endpoint-level errors are described in detail for each endpoint.
 
@@ -56,7 +56,7 @@ A `406` response code indicates that the HTTP headers do not include `Accept: ap
 #Endpoints
 
 <br>
-##/getFullDomStructure/:url
+## /getFullDomStructure/:url
 
 __Description:__ Returns entire available DOM content for specified URL as an array of nested DomNode objects.
 
@@ -90,7 +90,7 @@ Content: `{"error" : "DOM STRUCTURE IS MISSING OR OTHERWISE NOT UNDERSTOOD BY TH
 
 
 <br>
-##/getDomNodeListByClassStarting/:className/:url
+## /getDomNodeListByClassStarting/:className/:url
 
 __Description:__ Returns an array of nested DomNode objects for the classname starting with the string `:className`.
 
@@ -125,7 +125,7 @@ Content: `{"error" : "CLASS COULD NOT BE FOUND."}`
 
 
 <br>
-##/getDomNodeById/:id/:url
+## /getDomNodeById/:id/:url
 
 __Description:__ Returns a DomNode object for a specified `:id` existing within a `:url`, and its children if applicable.
 
@@ -159,7 +159,7 @@ Content: `{"error" : "ID COULD NOT BE FOUND."}`
 
 
 <br>
-##/getAllPageLinks/:abs/:url
+## /getAllPageLinks/:abs/:url
 
 __Description:__ Returns an array of strings for each link on the specified page.
 
@@ -199,7 +199,7 @@ Content: `{"error" : "NO LINKS FOUND. POTENTIALLY CORRUPT DOM STRUCTURE."}`
 
 
 <br>
-##/validUrl/:url
+## /validUrl/:url
 
 __Description:__ Verifies whether or not a requested `:url` will work with other endpoints within the API.
 
