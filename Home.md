@@ -166,7 +166,7 @@ __Method:__ GET
 
 __Response Format:__ JSON
 
-__Example Request:__ `GET https://simplescraper.herokuapp.com/getAllPageLinks/true/https%253A%252F%252Fspring.io%252Fguides%252Fgs%252Fhandling-form-submission%252F"`
+__Example Request:__ `GET https://simplescraper.herokuapp.com/getAllPageLinks/true/https%253A%252F%252Fspring.io%252Fguides%252Fgs%252Fhandling-form-submission%252F`
 
 __Success Response:__
 
@@ -198,7 +198,7 @@ __Method:__ GET
 
 __Response Format:__ JSON
 
-__Example Request:__ `GET https://simplescraper.herokuapp.com/validUrl/https%253A%252F%252Fspring.io%252Fguides%252Fgs%252Fhandling-form-submission%252F"`
+__Example Request:__ `GET https://simplescraper.herokuapp.com/validUrl/https%253A%252F%252Fspring.io%252Fguides%252Fgs%252Fhandling-form-submission%252F`
 
 __Success Response:__
 
